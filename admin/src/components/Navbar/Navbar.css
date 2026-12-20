@@ -1,0 +1,31 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4%;
+}
+
+/* .navbar .logo{
+    width: max(10%,80px);
+} */
+
+.logo {
+  width: 250px;
+  font-size: 38px;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 1px;
+
+  background: linear-gradient(90deg, #ff4d00, #ff7b00, #ffb300);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.navbar .profile{
+    width: 40px;
+}
